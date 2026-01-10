@@ -1,0 +1,73 @@
+/* Calculatrice spécifique */
+.calc-container {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 100%;
+}
+
+.calc-display {
+    background: white;
+    border: 4px solid var(--phone-border);
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 2.5rem;
+    text-align: right;
+    min-height: 60px;
+    box-shadow: inset 4px 4px 0 rgba(0, 0, 0, 0.05);
+    word-break: break-all;
+}
+
+.calc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+    flex-grow: 1;
+}
+
+.calc-btn {
+    background: white;
+    border: 3px solid var(--phone-border);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 3px 3px 0px #333;
+    transition: all 0.1s;
+    user-select: none;
+}
+
+.calc-btn:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0px #333;
+}
+
+.calc-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px #333;
+}
+
+.btn-orange {
+    background-color: #ffd8a8;
+}
+
+.btn-blue {
+    background-color: #a5d8ff;
+}
+
+.btn-green {
+    background-color: #b2f2bb;
+}
+
+.btn-clear {
+    background-color: #ffc9c9;
+}
+
+.btn-equal {
+    background-color: #d8f5a2;
+    grid-column: span 2;
+}

@@ -1,55 +1,42 @@
 import React from 'react';
-import './styles/App.css';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Home from './pages/Home';
+import Musique from './functions/Musique/Musique';
+import Calculatrice from './functions/Calculatrice/Calculatrice';
+import Dessin from './functions/Dessin/Dessin';
+import PlaceholderPage from './components/PlaceholderPage';
 
-import { icons } from './functions/iconsConfig';
+// Import de tous les styles
+import './styles/App.css';
 
 function App() {
   return (
-    <div className="phone">
-      <div className="phone-border-pattern"></div>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/musique" element={<Musique />} />
+        <Route path="/calculatrice" element={<Calculatrice />} />
+        <Route path="/dessin" element={<Dessin />} />
 
-      {/* SVG Filter for hand-drawn effect */}
-      <svg style={{ position: 'absolute', width: 0, height: 0 }}>
-        <filter id="rough-paper">
-          <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="5" result="noise" />
-          <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" />
-        </filter>
-        <filter id="sketchy-lines">
-          <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" result="turbulence" />
-          <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="3" xChannelSelector="R" yChannelSelector="G" />
-        </filter>
-      </svg>
+        {/* Routes pour les placeholders */}
+        <Route path="/jeux" element={<PlaceholderPage title="Jeux" />} />
+        <Route path="/appel" element={<PlaceholderPage title="Appel" />} />
+        <Route path="/message" element={<PlaceholderPage title="Message" />} />
+        <Route path="/photo" element={<PlaceholderPage title="Photo" />} />
+        <Route path="/video" element={<PlaceholderPage title="Vidéo" />} />
+        <Route path="/chrono" element={<PlaceholderPage title="Chrono" />} />
+        <Route path="/intime" element={<PlaceholderPage title="Intime" />} />
+        <Route path="/porte" element={<PlaceholderPage title="Porte" />} />
+        <Route path="/portail" element={<PlaceholderPage title="Portail" />} />
+        <Route path="/commande" element={<PlaceholderPage title="Commande" />} />
+        <Route path="/devinette" element={<PlaceholderPage title="Devinette" />} />
+        <Route path="/tele" element={<PlaceholderPage title="Télé" />} />
+        <Route path="/lumiere" element={<PlaceholderPage title="Lumière" />} />
 
-      <div className="screen">
-        <div className="status-bar">
-          <span className="time">17:27</span>
-          <span className="time">17:27</span>
-        </div>
-
-        <div className="icon-grid">
-          {icons.map((icon, index) => (
-            <div key={index} className="icon-item">
-              <div
-                className="icon-wrapper sketchy"
-                style={{
-                  backgroundPosition: `${(icon.x / 3) * 100}% ${(icon.y / 3) * 100}%`
-                }}
-              >
-              </div>
-              <div className="icon-label">{icon.name}</div>
-            </div>
-          ))}
-        </div>
-
-        <div className="footer-decorations">
-          <span className="decor-item smile1"></span>
-          <span className="decor-item heart1"></span>
-          <span className="decor-item lips1"></span>
-          <span className="decor-item heart2"></span>
-          <span className="decor-item smile2"></span>
-        </div>
-      </div>
-    </div>
+        {/* Redirection vers l'accueil pour les routes inconnues */}
+        <Route path="*" element={<Home />} />
+      </Routes>
+    </Router>
   );
 }
 
