@@ -1,16 +1,37 @@
-# React + Vite
+##Objectif du projet
+Cette application est un projet d’apprentissage, initialement démarré avec ma fille, qui me sert aujourd’hui de bac à sable technique.
+J’y teste des idées, des composants, des architectures et des fonctionnalités avant de les intégrer dans des projets plus aboutis.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ce dépôt n’a donc pas vocation à représenter un produit final, mais plutôt ma manière de :
+- explorer de nouvelles approches,
+- apprendre en continu,
+- prototyper rapidement,
+- documenter ma progression.
 
-Currently, two official plugins are available:
+##Ce que contient ce projet
+Même si l’application n’est pas terminée, elle inclut plusieurs éléments intéressants pour comprendre ma démarche :
+- Exploration d’interface : tests de composants, animations, interactions.
+- Architecture front : organisation du code, gestion d’état, modularité.
+- Expérimentations UI/UX : essais de styles, maquettes, prototypes.
+- Travail en duo parent/enfant : une dimension créative et pédagogique qui a guidé les premières versions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Ce projet évolue au fil du temps, au gré de mes apprentissages et de mes besoins.
 
-## React Compiler
+##Stack technique
+- Framework / Librairie : React 
+- Langage : JavaScript
+- Outils : Expo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##État du projet
+Le projet est en cours d’évolution.
+Certaines fonctionnalités sont incomplètes ou en version prototype, c’est volontaire.
 
-## Expanding the ESLint configuration
+##Prochaines étapes
+Ce projet continuera d’évoluer au fil de mes expérimentations.
+Parmi les pistes possibles :
+- amélioration de l’interface,
+- ajout de nouvelles fonctionnalités,
+- refactorisation de certaines parties,
+- documentation progressive.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Ce projet n’est pas une vitrine “parfaite”, mais un espace authentique de création et d’apprentissage.
